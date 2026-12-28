@@ -3,7 +3,7 @@ import sensor.modelo.*;
 
 public class Main {
 
-    public static void main(String[] args) {
+    public static void main() {
 
         Medible m1 = new SensorTemperatura(23.5);
 
